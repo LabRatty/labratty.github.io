@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "updated_at": "2026-12-26T20:17:05.504611+00:00",
-  "data_time": "2026-12-26T20:16:36.091520+00:00",
-  "solar_kw": 1419.72,
-  "home_kw": 1419.72,
-  "grid_kw": 0.0,
-  "net_grid_kw": -0.0,
-  "grid_status": "Exporting"
+  "updated_at": "2026-12-26T20:17:36.643050+00:00",
+  "data_time": "2026-12-26T20:17:06.208490+00:00",
+  "solar_kw": 1399.2,
+  "home_kw": 1681.92,
+  "grid_kw": 282.72,
+  "net_grid_kw": -282.72,
+  "grid_status": "Importing"
 }
